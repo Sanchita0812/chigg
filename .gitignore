@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+dist
+data/
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
+dataset/
+1797832421911-twiggy_genie_v1.zip
+evals/latest-run.tmp.json
